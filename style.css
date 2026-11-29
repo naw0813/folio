@@ -93,7 +93,7 @@ nav {
 
 nav a {
     text-decoration: none;
-    font-size: 16px;
+    font-size: 14px;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -238,7 +238,7 @@ h1 span {
 }
 
 .about-text h2 {
-    font-size: 25px;
+    font-size: 16px;
     margin-bottom: 20px;
     margin-top: 20px;
 }
@@ -277,12 +277,12 @@ h1 span {
 }
 
 .work-item h2 {
-    font-size: 18px;
+    font-size: 14px;
     margin-bottom: 8px;
 }
 
 .work-item > p:not(.eyebrow) {
-    font-size: 14px;
+    font-size: 12px;
     line-height: 1.5;
 }
 
@@ -307,7 +307,7 @@ h1 span {
 
 .contact-details a,
 .contact-details h3 {
-    font-size: 20px;
+    font-size: 16px;
     text-decoration: none;
     margin-right: 20px;
 }
@@ -328,7 +328,7 @@ textarea {
     border: none;
     border-bottom: 1px solid #5a73bf;
     padding: 18px 5px;
-    font-size: 15px;
+    font-size: 12px;
     outline: none;
 }
 
